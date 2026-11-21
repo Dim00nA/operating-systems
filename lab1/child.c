@@ -26,6 +26,7 @@ void write_int(int file, int value) {
     }
 }
 
+
 int main(int argc, char **argv) {
     if (argc != 2)
         return EXIT_FAILURE;
@@ -35,13 +36,17 @@ int main(int argc, char **argv) {
         write(STDERR_FILENO, msg, sizeof(msg) - 1);
         return EXIT_FAILURE;
     }
+
     if (write(STDOUT_FILENO, "\n", 1) != 1)
         return EXIT_FAILURE;
+
+
 
     char token[64], c;
     int length = 0, result = 0, first = 1;
     ssize_t bytes;
     while ((bytes = read(STDIN_FILENO, &c, 1)) == 1) {
+
         int separator = strchr(" \t\r\n\v\f", c) != NULL;
         if (c == '\0' || (length == 63 && !separator)) {
             const char msg[] = "error: invalid integer\n";
@@ -49,6 +54,7 @@ int main(int argc, char **argv) {
             return EXIT_FAILURE;
         }
         if (!separator) {
+
             token[length++] = c;
             continue;
         }
@@ -78,6 +84,8 @@ int main(int argc, char **argv) {
             }
             length = 0;
         }
+
+        
         if (c == '\n') {
             if (!first)
                 write_int(file, result);

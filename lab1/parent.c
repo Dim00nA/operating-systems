@@ -24,6 +24,8 @@ int main(void) {
     }
     filename_of_title[length_title_bytes] = '\0';
 
+
+
     int parent_to_child[2], child_to_parent[2];
     if (pipe(parent_to_child) == -1){
         return EXIT_FAILURE;
@@ -34,6 +36,8 @@ int main(void) {
     if (signal(SIGPIPE, SIG_IGN) == SIG_ERR){
         return EXIT_FAILURE;
     }
+
+
     pid_t child = fork();
     if (child == -1){
         return EXIT_FAILURE;
@@ -59,8 +63,11 @@ int main(void) {
         close(parent_to_child[0]);
         close(child_to_parent[1]);
 
+
         char ready;
         int success = read(child_to_parent[0], &ready, 1) == 1;
+
+
         int unfinished = 0;
 
         while (success) {
@@ -87,6 +94,8 @@ int main(void) {
                 break;
         }
 
+
+        
         close(parent_to_child[1]);
         close(child_to_parent[0]);
 
