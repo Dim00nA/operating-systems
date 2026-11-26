@@ -1,0 +1,360 @@
+N: 100000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 18.453 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 15.065 | 1.2249 | 1.2249
+N: 100000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 15.995 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 12.721 | 1.2574 | 1.2574
+N: 100000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 15.954 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 16.267 | 0.9808 | 0.9808
+N: 100000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 17.228 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 8.730 | 1.9734 | 0.9867
+N: 100000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 16.545 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 8.725 | 1.8962 | 0.9481
+N: 100000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 16.211 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 8.884 | 1.8247 | 0.9123
+N: 100000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 15.845 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 6.490 | 2.4415 | 0.8138
+N: 100000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 17.379 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 7.192 | 2.4165 | 0.8055
+N: 100000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 17.060 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 6.733 | 2.5335 | 0.8445
+N: 100000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 15.737 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 5.757 | 2.7335 | 0.6834
+N: 100000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 15.884 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 5.927 | 2.6798 | 0.6700
+N: 100000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 15.891 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 5.665 | 2.8054 | 0.7014
+N: 100000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 15.916 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 5.087 | 3.1291 | 0.1956
+N: 100000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 17.073 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 5.464 | 3.1243 | 0.1953
+N: 100000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 15.633 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 5.226 | 2.9914 | 0.1870
+N: 100000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 16.158 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 6.983 | 2.3138 | 0.0723
+N: 100000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 16.942 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 7.136 | 2.3742 | 0.0742
+N: 100000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 15.712 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 7.060 | 2.2256 | 0.0696
+N: 100000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 15.955 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 12.081 | 1.3207 | 0.0103
+N: 100000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 17.781 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 14.247 | 1.2480 | 0.0098
+N: 100000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 16.630 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 13.429 | 1.2383 | 0.0097
+N: 100000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 17.135 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 54.848 | 0.3124 | 0.0003
+N: 100000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 16.782 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 50.617 | 0.3315 | 0.0003
+N: 100000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 16.550 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 53.221 | 0.3110 | 0.0003
+N: 1000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 145.622 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 147.485 | 0.9874 | 0.9874
+N: 1000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 146.227 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 139.978 | 1.0446 | 1.0446
+N: 1000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 146.044 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 141.182 | 1.0344 | 1.0344
+N: 1000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 146.914 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 75.343 | 1.9499 | 0.9750
+N: 1000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 146.134 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 74.674 | 1.9569 | 0.9785
+N: 1000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 143.908 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 74.661 | 1.9275 | 0.9637
+N: 1000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 144.945 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 57.141 | 2.5366 | 0.8455
+N: 1000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 144.251 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 55.673 | 2.5910 | 0.8637
+N: 1000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 144.670 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 62.129 | 2.3285 | 0.7762
+N: 1000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 144.556 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 46.230 | 3.1269 | 0.7817
+N: 1000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 149.670 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 46.920 | 3.1899 | 0.7975
+N: 1000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 144.365 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 50.633 | 2.8512 | 0.7128
+N: 1000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 148.221 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 49.876 | 2.9718 | 0.1857
+N: 1000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 147.210 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 37.618 | 3.9133 | 0.2446
+N: 1000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 143.291 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 37.810 | 3.7897 | 0.2369
+N: 1000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 143.596 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 46.818 | 3.0671 | 0.0958
+N: 1000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 143.257 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 50.619 | 2.8301 | 0.0884
+N: 1000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 140.373 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 47.388 | 2.9622 | 0.0926
+N: 1000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 143.694 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 69.101 | 2.0795 | 0.0162
+N: 1000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 141.994 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 63.284 | 2.2437 | 0.0175
+N: 1000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 143.672 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 67.133 | 2.1401 | 0.0167
+N: 1000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 140.332 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 97.876 | 1.4338 | 0.0014
+N: 1000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 142.142 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 115.669 | 1.2289 | 0.0012
+N: 1000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 142.716 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 106.292 | 1.3427 | 0.0013
+N: 10000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 1580.967 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 1602.478 | 0.9866 | 0.9866
+N: 10000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 1571.763 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 1579.102 | 0.9954 | 0.9954
+N: 10000000; logical CPUs: 16; thread limit: 1
+Check: OK
+Sequential: 1600.368 ms
+Threads | Time (ms) | Speedup | Efficiency
+1 | 1608.961 | 0.9947 | 0.9947
+N: 10000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 1592.950 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 833.354 | 1.9115 | 0.9557
+N: 10000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 1633.078 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 839.181 | 1.9460 | 0.9730
+N: 10000000; logical CPUs: 16; thread limit: 2
+Check: OK
+Sequential: 1578.519 ms
+Threads | Time (ms) | Speedup | Efficiency
+2 | 835.637 | 1.8890 | 0.9445
+N: 10000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 1588.332 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 612.546 | 2.5930 | 0.8643
+N: 10000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 1584.663 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 606.711 | 2.6119 | 0.8706
+N: 10000000; logical CPUs: 16; thread limit: 3
+Check: OK
+Sequential: 1590.698 ms
+Threads | Time (ms) | Speedup | Efficiency
+3 | 605.489 | 2.6271 | 0.8757
+N: 10000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 1579.891 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 500.540 | 3.1564 | 0.7891
+N: 10000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 1573.669 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 506.237 | 3.1086 | 0.7771
+N: 10000000; logical CPUs: 16; thread limit: 4
+Check: OK
+Sequential: 1576.036 ms
+Threads | Time (ms) | Speedup | Efficiency
+4 | 498.481 | 3.1617 | 0.7904
+N: 10000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 1588.248 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 382.032 | 4.1574 | 0.2598
+N: 10000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 1578.535 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 376.324 | 4.1946 | 0.2622
+N: 10000000; logical CPUs: 16; thread limit: 16
+Check: OK
+Sequential: 1582.176 ms
+Threads | Time (ms) | Speedup | Efficiency
+16 | 377.388 | 4.1924 | 0.2620
+N: 10000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 1585.268 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 447.501 | 3.5425 | 0.1107
+N: 10000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 1589.512 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 450.634 | 3.5273 | 0.1102
+N: 10000000; logical CPUs: 16; thread limit: 32
+Check: OK
+Sequential: 1579.706 ms
+Threads | Time (ms) | Speedup | Efficiency
+32 | 456.341 | 3.4617 | 0.1082
+N: 10000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 1585.774 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 559.990 | 2.8318 | 0.0221
+N: 10000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 1593.429 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 559.292 | 2.8490 | 0.0223
+N: 10000000; logical CPUs: 16; thread limit: 128
+Check: OK
+Sequential: 1595.186 ms
+Threads | Time (ms) | Speedup | Efficiency
+128 | 565.448 | 2.8211 | 0.0220
+N: 10000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 1585.020 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 855.421 | 1.8529 | 0.0018
+N: 10000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 1576.846 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 875.450 | 1.8012 | 0.0018
+N: 10000000; logical CPUs: 16; thread limit: 1024
+Check: OK
+Sequential: 1573.497 ms
+Threads | Time (ms) | Speedup | Efficiency
+1024 | 848.385 | 1.8547 | 0.0018
